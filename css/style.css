@@ -886,6 +886,8 @@ figcaption {
   font-size: 0.85em;
   color: var(--ink);
   opacity: 0.8;
+  max-width: var(--max-width-content);
+  margin: 0 auto;
 }
 .project__image {
   width: 100%;
@@ -893,6 +895,12 @@ figcaption {
   height: auto;
   border-radius: 1rem;
   margin: 0 auto;
+}
+.project__video {
+  max-width: min(100%, 800px);
+  aspect-ratio: 800 / 722;
+  border: 1px solid var(--border-color);
+  background-color: #0d1b2a;
 }
 #journeymap > img {
   max-width: 600px;
