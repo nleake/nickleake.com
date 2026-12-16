@@ -1,407 +1,708 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta content="width=device-width, initial-scale=1.0" name="viewport">
-        <title>Nick Leake: Treasury Design System</title>
-        <meta content="This page outlines the work Nick completed with the United States Treasury Department as a federal IT specialist." name="description">
-        <link href="css/style.css" rel="stylesheet">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-        <script src="js/tdds-accordion.js" defer></script>
-        <script src="js/tdds-button.js" defer></script>
-        <script src="js/tdds-datepicker.js" defer></script>
-    </head>
-    <body>
-        <a href="#main-content" class="screen-reader-text">Skip to content</a>
-        <nav class="nav" aria-label="Main navigation">
-            <div class="nav__left">
-                <a class="nav__logo" href="index.html">
-                    <img alt="a fist clutching a leek" id="logo" src="images/nickleake_site_logotype.svg">
-                </a>
-            </div>
-        </nav>
-        <main class="container" id="main-content">
-            <header>
-                <h1 class="project__title">U.S. Treasury Department</h1>
-                <p class="project__subtitle">design systems, figma, agentic ai</p>
-                                            <figure style="padding-bottom: var(--space-lg);">
-                    <img alt="a screenshot of a Treasury webpage outlining policy issues and the Inflation Reduction Act." src="images/projects/treasury/exploded-treasury-site.webp" class="project__image">
-                </figure>
-                
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Nick Leake: Treasury Design System</title>
+    <meta
+      content="This page outlines the work Nick completed with the United States Treasury Department as a federal IT specialist."
+      name="description"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="js/tdds-accordion.js" defer></script>
+    <script src="js/tdds-button.js" defer></script>
+    <script src="js/tdds-datepicker.js" defer></script>
+  </head>
+  <body>
+    <a href="#main-content" class="screen-reader-text">Skip to content</a>
+    <nav class="nav" aria-label="Main navigation">
+      <div class="nav__left">
+        <a class="nav__logo" href="index.html">
+          <img
+            alt="a fist clutching a leek"
+            id="logo"
+            src="images/nickleake_site_logotype.svg"
+          />
+        </a>
+      </div>
+    </nav>
+    <main class="container" id="main-content">
+      <header>
+        <h1 class="project__title">U.S. Treasury Department</h1>
+        <p class="project__subtitle">design systems, figma, agentic ai</p>
+        <figure style="padding-bottom: var(--space-lg)">
+          <img
+            alt="a screenshot of a Treasury webpage outlining policy issues and the Inflation Reduction Act."
+            src="images/projects/treasury/exploded-treasury-site.webp"
+            class="project__image"
+          />
+        </figure>
+      </header>
+      <section id="intro">
+        <h2>Remixing Standards</h2>
+        <p>
+          I joined the Treasury as a product designer during the COVID-19
+          crisis. Right as the administration was rolling out stimulus programs.
+          My office had to build trustworthy, working software to support these
+          programs asap.
+        </p>
 
-                
-            </header>
-            <section id="intro">
-            <h2>Remixing Standards</h2>
-                <p>
-                 I joined the Treasury as a product designer during the COVID-19 crisis. Right as the administration was rolling out stimulus programs. My office had to build trustworthy, working software to support these programs asap. 
-                 <p>I worked with developers and content strategists who launched several apps in record time. But there was a problem: each team was reinventing the wheel for design. Different colors, fonts, sizes, and button styles made our sites look inconsistent and unprofessional.
-                 </p>
-                <p>We started with a basic style guide and evolved it by remixing the <a href="https://designsystem.digital.gov/">U.S. Web Design System</a>. Our version has tokens for official branding, a multi-platform component library, and a detailed user guide. Over a dozen projects use the design system, but you can see it in action on  <a href="https://home.treasury.gov">treasury.gov</a> or <a href="https://bep.gov">bep.gov</a>. 
-                </p>
-            </section>
+        <p>
+          I worked with developers and content strategists who launched several
+          apps in record time. But there was a problem: each team was
+          reinventing the wheel for design. Different colors, fonts, sizes, and
+          button styles made our sites look inconsistent and unprofessional.
+        </p>
+        <p>
+          We started with a basic style guide and evolved it by remixing the
+          <a href="https://designsystem.digital.gov/">U.S. Web Design System</a
+          >. Our version has tokens for official branding, a multi-platform
+          component library, and a detailed user guide. Over a dozen projects
+          use the design system, but you can see it in action on
+          <a href="https://home.treasury.gov">treasury.gov</a> or
+          <a href="https://bep.gov">bep.gov</a>.
+        </p>
+      </section>
 
-            <figure>
-                <video
-                    class="project__image project__video"
-                    controls
-                    playsinline
-                    preload="metadata"
-                    poster="images/projects/treasury/tdds-landing-poster.jpg"
-                    width="800"
-                    height="722"
-                    aria-label="Walkthrough of the landing page and documentation site, showing design tokens, typography, form controls, dark and light mode previews, and AI agent setup."
+      <figure>
+        <video
+          class="project__image project__video"
+          controls
+          playsinline
+          preload="metadata"
+          poster="images/projects/treasury/tdds-landing-poster.jpg"
+          width="800"
+          height="722"
+          aria-label="Walkthrough of the landing page and documentation site, showing design tokens, typography, form controls, dark and light mode previews, and AI agent setup."
+        >
+          <source
+            src="images/projects/treasury/tdds-landing.webm"
+            type="video/webm"
+          />
+          <p>
+            Your browser does not support HTML video.
+            <a href="images/projects/treasury/tdds-landing.webm"
+              >Download the TDDS walkthrough video (WebM, 1.2 MB)</a
+            >.
+          </p>
+        </video>
+        <figcaption>
+          Walkthrough of the documentation site—covering tokens, form controls,
+          and AI agent setup.
+        </figcaption>
+      </figure>
+      <figure>
+        <img
+          alt="Cover and Headings pages of the Treasury Design System."
+          src="images/projects/treasury/TDDS-Components1.webp"
+          class="project__image"
+        />
+      </figure>
+      <figure>
+        <img
+          alt="a screenshot of the Treasury design system documentation outlining how to use brand colors."
+          src="images/projects/treasury/design-system.webp"
+          class="project__image"
+        />
+      </figure>
+      <figure>
+        <img
+          alt="Buttons and Cards pages of the Treasury Design System."
+          src="images/projects/treasury/TDDS-Components2.webp"
+          class="project__image"
+        />
+      </figure>
+
+      <figure>
+        <img
+          alt="a screenshot of the Treasury design system documentation outlining how to use form controls alongside the bep.gov home page."
+          src="images/projects/treasury/form-controls.webp"
+          class="project__image"
+        />
+      </figure>
+      <section id="demo-area" class="demo-section">
+        <h2>Reusable Components</h2>
+        <div class="component-switcher">
+          <label for="component-select">Preview:</label>
+          <select id="component-select">
+            <option value="accordion">Accordion</option>
+            <option value="button">Button</option>
+            <option value="datepicker">Date Picker</option>
+          </select>
+        </div>
+
+        <div id="demo-accordion-wrapper" class="demo-grid">
+          <div class="demo-component">
+            <tdds-accordion heading="First Amendment" open>
+              <p>
+                Congress shall make no law respecting an establishment of
+                religion, or prohibiting the free exercise thereof; or abridging
+                the freedom of speech, or of the press; or the right of the
+                people peaceably to assemble, and to petition the Government for
+                a redress of grievances.
+              </p>
+            </tdds-accordion>
+          </div>
+          <article class="demo-docs">
+            <h3>Accordion Guidelines</h3>
+            <ul>
+              <li>
+                <strong>When to use:</strong> Use to organize and hide content
+                to avoid overwhelming users, especially when they only need
+                specific pieces of information.
+              </li>
+              <li>
+                <strong>When not to use:</strong> Avoid for critical information
+                that everyone must see or for low content volume where
+                condensing adds unnecessary cognitive load.
+              </li>
+            </ul>
+            <div
+              style="margin-top: 2rem; display: flex; justify-content: flex-end"
+            >
+              <button
+                id="copy-accordion-code"
+                class="cta-button"
+                style="
+                  padding: 0.5rem 1rem;
+                  font-size: 0.875rem;
+                  border-radius: 4px;
+                  display: inline-flex;
+                  align-items: center;
+                  gap: 0.5rem;
+                "
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="feather feather-copy"
                 >
-                    <source src="images/projects/treasury/tdds-landing.webm" type="video/webm">
-                    <p>Your browser does not support HTML video. <a href="images/projects/treasury/tdds-landing.webm">Download the TDDS walkthrough video (WebM, 1.2 MB)</a>.</p>
-                </video>
-                <figcaption>
-                    Walkthrough of the documentation site—covering tokens, form controls, and AI agent setup.
-                </figcaption>
-            </figure>
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path
+                    d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+                  ></path>
+                </svg>
+                <span>Copy Code</span>
+              </button>
+            </div>
+          </article>
+        </div>
 
-            <figure>
-                <img alt="Cover and Headings pages of the Treasury Design System." src="images/projects/treasury/TDDS-Components1.webp" class="project__image">
-            </figure>
-            <figure>
-                <img alt="a screenshot of the Treasury design system documentation outlining how to use brand colors." src="images/projects/treasury/design-system.webp" class="project__image">
-            </figure>
-            <figure>
-                <img alt="Buttons and Cards pages of the Treasury Design System." src="images/projects/treasury/TDDS-Components2.webp" class="project__image">
-            </figure>
+        <div id="demo-button-wrapper" class="demo-grid hidden">
+          <div class="demo-component">
+            <div
+              style="
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                min-height: 100px;
+              "
+            >
+              <tdds-button id="preview-button" variant="primary" size="default"
+                >Primary Button</tdds-button
+              >
+            </div>
 
-            <figure>
-                <img alt="a screenshot of the Treasury design system documentation outlining how to use form controls alongside the bep.gov home page." src="images/projects/treasury/form-controls.webp" class="project__image">
-            </figure>
-                <section id="demo-area" class="demo-section">
-                    <h2>Reusable Components</h2>
-            <div class="component-switcher">
-                <label for="component-select">Preview:</label>
-                <select id="component-select">
-                    <option value="accordion">Accordion</option>
-                    <option value="button">Button</option>
-                    <option value="datepicker">Date Picker</option>
+            <div class="button-controls">
+              <div class="control-group">
+                <label for="variant-select">Variant</label>
+                <select id="variant-select">
+                  <option value="primary">Primary (Blue)</option>
+                  <option value="outline">Outline (Blue)</option>
+                  <option value="danger">Danger (Red)</option>
                 </select>
-            </div>
+              </div>
 
-            <div id="demo-accordion-wrapper" class="demo-grid">
-                <div class="demo-component">
-                    <tdds-accordion heading="First Amendment" open>
-                        <p>Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.</p>
-                    </tdds-accordion>
+              <div class="control-group">
+                <label>Size</label>
+                <div class="radio-group">
+                  <label class="radio-option">
+                    <input type="radio" name="size-radio" value="small" /> Small
+                    (11px)
+                  </label>
+                  <label class="radio-option">
+                    <input
+                      type="radio"
+                      name="size-radio"
+                      value="default"
+                      checked
+                    />
+                    Default (16px)
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="size-radio" value="large" /> Large
+                    (20px)
+                  </label>
                 </div>
-                <article class="demo-docs">
-                    <h3>Accordion Guidelines</h3>
-                    <ul>
-                        <li><strong>When to use:</strong> Use to organize and hide content to avoid overwhelming users, especially when they only need specific pieces of information.</li>
-                        <li><strong>When not to use:</strong> Avoid for critical information that everyone must see or for low content volume where condensing adds unnecessary cognitive load.</li>
-                    </ul>
-                    <div style="margin-top: 2rem; display: flex; justify-content: flex-end;">
-                        <button id="copy-accordion-code" class="cta-button" style="padding: 0.5rem 1rem; font-size: 0.875rem; border-radius: 4px; display: inline-flex; align-items: center; gap: 0.5rem;">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                            <span>Copy Code</span>
-                        </button>
-                    </div>
-                </article>
+              </div>
             </div>
+          </div>
+          <article class="demo-docs">
+            <h3 id="button-guidelines-heading">Primary Button Guidelines</h3>
+            <ul id="button-guidelines-list">
+              <li>
+                <strong>When to use:</strong> Use for the primary action on a
+                page or form. It should be the most prominent action visually.
+              </li>
+              <li>
+                <strong>When not to use:</strong> Avoid having multiple primary
+                buttons on the same page as it creates visual competition and
+                confusion.
+              </li>
+            </ul>
+            <div
+              style="margin-top: 2rem; display: flex; justify-content: flex-end"
+            >
+              <button
+                id="copy-button-code"
+                class="cta-button"
+                style="
+                  padding: 0.5rem 1rem;
+                  font-size: 0.875rem;
+                  border-radius: 4px;
+                  display: inline-flex;
+                  align-items: center;
+                  gap: 0.5rem;
+                "
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="feather feather-copy"
+                >
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path
+                    d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+                  ></path>
+                </svg>
+                <span>Copy Code</span>
+              </button>
+            </div>
+          </article>
+        </div>
 
-            <div id="demo-button-wrapper" class="demo-grid hidden">
-                <div class="demo-component">
-                    <div style="display: flex; justify-content: center; align-items: center; min-height: 100px;">
-                        <tdds-button id="preview-button" variant="primary" size="default">Primary Button</tdds-button>
-                    </div>
-                    
-                    <div class="button-controls">
-                        <div class="control-group">
-                            <label for="variant-select">Variant</label>
-                            <select id="variant-select">
-                                <option value="primary">Primary (Blue)</option>
-                                <option value="outline">Outline (Blue)</option>
-                                <option value="danger">Danger (Red)</option>
-                            </select>
-                        </div>
-                        
-                        <div class="control-group">
-                            <label>Size</label>
-                            <div class="radio-group">
-                                <label class="radio-option">
-                                    <input type="radio" name="size-radio" value="small"> Small (11px)
-                                </label>
-                                <label class="radio-option">
-                                    <input type="radio" name="size-radio" value="default" checked> Default (16px)
-                                </label>
-                                <label class="radio-option">
-                                    <input type="radio" name="size-radio" value="large"> Large (20px)
-                                </label>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <article class="demo-docs">
-                    <h3 id="button-guidelines-heading">Primary Button Guidelines</h3>
-                    <ul id="button-guidelines-list">
-                        <li><strong>When to use:</strong> Use for the primary action on a page or form. It should be the most prominent action visually.</li>
-                        <li><strong>When not to use:</strong> Avoid having multiple primary buttons on the same page as it creates visual competition and confusion.</li>
-                    </ul>
-                    <div style="margin-top: 2rem; display: flex; justify-content: flex-end;">
-                        <button id="copy-button-code" class="cta-button" style="padding: 0.5rem 1rem; font-size: 0.875rem; border-radius: 4px; display: inline-flex; align-items: center; gap: 0.5rem;">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                            <span>Copy Code</span>
-                        </button>
-                    </div>
-                </article>
+        <div id="demo-datepicker-wrapper" class="demo-grid hidden">
+          <div class="demo-component">
+            <div
+              style="
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                min-height: 200px;
+              "
+            >
+              <tdds-datepicker
+                id="preview-datepicker"
+                label="Appointment date"
+                hint="mm/dd/yyyy"
+              ></tdds-datepicker>
             </div>
-
-            <div id="demo-datepicker-wrapper" class="demo-grid hidden">
-                <div class="demo-component">
-                    <div style="display: flex; justify-content: center; align-items: center; min-height: 200px;">
-                        <tdds-datepicker id="preview-datepicker" label="Appointment date" hint="mm/dd/yyyy"></tdds-datepicker>
-                    </div>
-                </div>
-                <article class="demo-docs">
-                    <h3>Date Picker Guidelines</h3>
-                    <ul>
-                        <li><strong>When to use:</strong> Use to help users pick a date, especially when they need to see the day of the week or when the date is relative to today.</li>
-                        <li><strong>When not to use:</strong> Avoid for well-known dates like birth dates, where typing or selecting from lists is often faster.</li>
-                    </ul>
-                    <div style="margin-top: 2rem; display: flex; justify-content: flex-end;">
-                        <button id="copy-datepicker-code" class="cta-button" style="padding: 0.5rem 1rem; font-size: 0.875rem; border-radius: 4px; display: inline-flex; align-items: center; gap: 0.5rem;">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-copy"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                            <span>Copy Code</span>
-                        </button>
-                    </div>
-                </article>
+          </div>
+          <article class="demo-docs">
+            <h3>Date Picker Guidelines</h3>
+            <ul>
+              <li>
+                <strong>When to use:</strong> Use to help users pick a date,
+                especially when they need to see the day of the week or when the
+                date is relative to today.
+              </li>
+              <li>
+                <strong>When not to use:</strong> Avoid for well-known dates
+                like birth dates, where typing or selecting from lists is often
+                faster.
+              </li>
+            </ul>
+            <div
+              style="margin-top: 2rem; display: flex; justify-content: flex-end"
+            >
+              <button
+                id="copy-datepicker-code"
+                class="cta-button"
+                style="
+                  padding: 0.5rem 1rem;
+                  font-size: 0.875rem;
+                  border-radius: 4px;
+                  display: inline-flex;
+                  align-items: center;
+                  gap: 0.5rem;
+                "
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="feather feather-copy"
+                >
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path
+                    d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+                  ></path>
+                </svg>
+                <span>Copy Code</span>
+              </button>
             </div>
-        </section>
-        <figure>
-                    <img alt="a screenshot of a Treasury webpage outlining policy issues and the Inflation Reduction Act." src="images/projects/treasury/treasury-site.webp" class="project__image">
-                </figure>
-            <figure>
-                <img alt="a screenshot of data visualizations within the Treasury design system." src="images/projects/treasury/datavisualizations.webp" class="project__image">
-            </figure>
-            <section id="soi-comparison" class="comparison-section">
-                <div class="comparison-container">
-                    <div class="comparison-card">
-                        <div class="media-wrapper">
-                            <img src="images/projects/treasury/soi-old.png" alt="Screenshot of the original Statistics of Income website, showcasing a dense, text-heavy layout with traditional and complex navigation." class="comparison-media" loading="lazy">
-                        </div>
-                        <p class="comparison-desc"><strong>BEFORE:</strong> Text-heavy static pages, complex navigation, and inconsistent styling. Data is hard to find. Slow updates.</p>
-                    </div>
-                    <div class="comparison-card">
-                        <div class="media-wrapper">
-                            <video src="images/projects/treasury/soi.webm" autoplay loop muted playsinline class="comparison-media" aria-label="Recording of the redesigned SOI website showing responsive navigation, cards, and data widgets"></video>
-                        </div>
-                        <p class="comparison-desc"><strong>AFTER:</strong> Designers use AI agents with design system skills to ship clean layouts with structured data visualizations in hours.</p>
-                    </div>
-                </div>
-            </section>
-            <figure>
-                <img alt="a mockup of someone visiting the treasury.gov website." src="images/projects/treasury/treasury-mockup.webp" class="project__image">
-            </figure>
-                        <figure>
-                <img alt="a mockup of potential enhancements to treasury.gov including data widgets and task-based navigation." src="images/projects/treasury/lookingAhead.webp" class="project__image">
-            </figure>
-            &nbsp;
-        <section id="componentPlayground">
+          </article>
+        </div>
+      </section>
+      <figure>
+        <img
+          alt="a screenshot of a Treasury webpage outlining policy issues and the Inflation Reduction Act."
+          src="images/projects/treasury/treasury-site.webp"
+          class="project__image"
+        />
+      </figure>
+      <figure>
+        <img
+          alt="a screenshot of data visualizations within the Treasury design system."
+          src="images/projects/treasury/datavisualizations.webp"
+          class="project__image"
+        />
+      </figure>
+      <section id="soi-comparison" class="comparison-section">
+        <div class="comparison-container">
+          <div class="comparison-card">
+            <div class="media-wrapper">
+              <img
+                src="images/projects/treasury/soi-old.png"
+                alt="Screenshot of the original Statistics of Income website, showcasing a dense, text-heavy layout with traditional and complex navigation."
+                class="comparison-media"
+                loading="lazy"
+              />
+            </div>
+            <p class="comparison-desc">
+              <strong>BEFORE:</strong> Text-heavy static pages, complex
+              navigation, and inconsistent styling. Data is hard to find. Slow
+              updates.
+            </p>
+          </div>
+          <div class="comparison-card">
+            <div class="media-wrapper">
+              <video
+                src="images/projects/treasury/soi.webm"
+                autoplay
+                loop
+                muted
+                playsinline
+                class="comparison-media"
+                aria-label="Recording of the redesigned SOI website showing responsive navigation, cards, and data widgets"
+              ></video>
+            </div>
+            <p class="comparison-desc">
+              <strong>AFTER:</strong> Designers use AI agents with design system
+              skills to ship clean layouts with structured data visualizations
+              in hours.
+            </p>
+          </div>
+        </div>
+      </section>
+      <figure>
+        <img
+          alt="a mockup of someone visiting the treasury.gov website."
+          src="images/projects/treasury/treasury-mockup.webp"
+          class="project__image"
+        />
+      </figure>
+      <figure>
+        <img
+          alt="a mockup of potential enhancements to treasury.gov including data widgets and task-based navigation."
+          src="images/projects/treasury/lookingAhead.webp"
+          class="project__image"
+        />
+      </figure>
+      &nbsp;
+      <section id="componentPlayground">
         <script>
-            document.addEventListener('DOMContentLoaded', () => {
-                console.log('Demo script initialized');
-                const componentSelect = document.getElementById('component-select');
-                const accordionWrapper = document.getElementById('demo-accordion-wrapper');
-                const buttonWrapper = document.getElementById('demo-button-wrapper');
-                const datepickerWrapper = document.getElementById('demo-datepicker-wrapper');
+          document.addEventListener("DOMContentLoaded", () => {
+            console.log("Demo script initialized");
+            const componentSelect = document.getElementById("component-select");
+            const accordionWrapper = document.getElementById(
+              "demo-accordion-wrapper",
+            );
+            const buttonWrapper = document.getElementById(
+              "demo-button-wrapper",
+            );
+            const datepickerWrapper = document.getElementById(
+              "demo-datepicker-wrapper",
+            );
 
-                if (!componentSelect || !accordionWrapper || !buttonWrapper || !datepickerWrapper) {
-                    console.error('Demo elements not found');
-                    return;
-                }
+            if (
+              !componentSelect ||
+              !accordionWrapper ||
+              !buttonWrapper ||
+              !datepickerWrapper
+            ) {
+              console.error("Demo elements not found");
+              return;
+            }
 
-                const handleComponentChange = (value) => {
-                    console.log('Switching to:', value);
-                    accordionWrapper.classList.add('hidden');
-                    buttonWrapper.classList.add('hidden');
-                    datepickerWrapper.classList.add('hidden');
+            const handleComponentChange = (value) => {
+              console.log("Switching to:", value);
+              accordionWrapper.classList.add("hidden");
+              buttonWrapper.classList.add("hidden");
+              datepickerWrapper.classList.add("hidden");
 
-                    if (value === 'accordion') {
-                        accordionWrapper.classList.remove('hidden');
-                    } else if (value === 'button') {
-                        buttonWrapper.classList.remove('hidden');
-                    } else if (value === 'datepicker') {
-                        datepickerWrapper.classList.remove('hidden');
-                    }
-                };
+              if (value === "accordion") {
+                accordionWrapper.classList.remove("hidden");
+              } else if (value === "button") {
+                buttonWrapper.classList.remove("hidden");
+              } else if (value === "datepicker") {
+                datepickerWrapper.classList.remove("hidden");
+              }
+            };
 
-                componentSelect.addEventListener('change', (e) => handleComponentChange(e.target.value));
-                
-                // Initialize state
-                handleComponentChange(componentSelect.value);
+            componentSelect.addEventListener("change", (e) =>
+              handleComponentChange(e.target.value),
+            );
 
-                // Copy functionality helper
-                const copyToClipboard = async (text, btn) => {
-                    try {
-                        await navigator.clipboard.writeText(text);
-                        const span = btn.querySelector('span');
-                        const originalText = span.textContent;
-                        span.textContent = 'Copied!';
-                        btn.style.backgroundColor = 'var(--secondary)';
-                        btn.style.color = 'var(--primary)';
-                        setTimeout(() => {
-                            span.textContent = originalText;
-                            btn.style.backgroundColor = '';
-                            btn.style.color = '';
-                        }, 2000);
-                    } catch (err) {
-                        console.error('Failed to copy: ', err);
-                    }
-                };
+            // Initialize state
+            handleComponentChange(componentSelect.value);
 
-                // Accordion Copy
-                const copyAccordionBtn = document.getElementById('copy-accordion-code');
-                copyAccordionBtn.addEventListener('click', () => {
-                    const code = `<tdds-accordion heading="First Amendment" open>
+            // Copy functionality helper
+            const copyToClipboard = async (text, btn) => {
+              try {
+                await navigator.clipboard.writeText(text);
+                const span = btn.querySelector("span");
+                const originalText = span.textContent;
+                span.textContent = "Copied!";
+                btn.style.backgroundColor = "var(--secondary)";
+                btn.style.color = "var(--primary)";
+                setTimeout(() => {
+                  span.textContent = originalText;
+                  btn.style.backgroundColor = "";
+                  btn.style.color = "";
+                }, 2000);
+              } catch (err) {
+                console.error("Failed to copy: ", err);
+              }
+            };
+
+            // Accordion Copy
+            const copyAccordionBtn = document.getElementById(
+              "copy-accordion-code",
+            );
+            copyAccordionBtn.addEventListener("click", () => {
+              const code = `<tdds-accordion heading="First Amendment" open>
     <p>Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof...</p>
 </tdds-accordion>`;
-                    copyToClipboard(code, copyAccordionBtn);
+              copyToClipboard(code, copyAccordionBtn);
+            });
+
+            // Button interaction logic
+            const previewButton = document.getElementById("preview-button");
+            const variantSelect = document.getElementById("variant-select");
+            const sizeRadios = document.getElementsByName("size-radio");
+            const buttonHeading = document.getElementById(
+              "button-guidelines-heading",
+            );
+            const buttonList = document.getElementById(
+              "button-guidelines-list",
+            );
+            const copyButtonBtn = document.getElementById("copy-button-code");
+
+            if (previewButton && variantSelect && buttonHeading && buttonList) {
+              const variantDocs = {
+                primary: {
+                  heading: "Primary Button Guidelines",
+                  use: "Use for the primary action on a page or form. It should be the most prominent action visually.",
+                  avoid:
+                    "Avoid having multiple primary buttons on the same page as it creates visual competition.",
+                },
+                outline: {
+                  heading: "Outline Button Guidelines",
+                  use: "Use for secondary actions that provide alternatives or additional functionality on the current page.",
+                  avoid:
+                    "Don’t use for navigation between pages; use links for that instead.",
+                },
+                danger: {
+                  heading: "Danger Button Guidelines",
+                  use: "Use for destructive actions like deleting data or canceling a critical process.",
+                  avoid:
+                    "Don’t use for non-destructive actions; it may cause unnecessary alarm.",
+                },
+              };
+
+              const updateButtonPreview = () => {
+                const variant = variantSelect.value;
+                let size = "default";
+                sizeRadios.forEach((radio) => {
+                  if (radio.checked) size = radio.value;
                 });
 
-                // Button interaction logic
-                const previewButton = document.getElementById('preview-button');
-                const variantSelect = document.getElementById('variant-select');
-                const sizeRadios = document.getElementsByName('size-radio');
-                const buttonHeading = document.getElementById('button-guidelines-heading');
-                const buttonList = document.getElementById('button-guidelines-list');
-                const copyButtonBtn = document.getElementById('copy-button-code');
+                previewButton.setAttribute("variant", variant);
+                previewButton.setAttribute("size", size);
+                previewButton.textContent =
+                  variant.charAt(0).toUpperCase() +
+                  variant.slice(1) +
+                  " Button";
 
-                if (previewButton && variantSelect && buttonHeading && buttonList) {
-                    const variantDocs = {
-                        primary: {
-                            heading: 'Primary Button Guidelines',
-                            use: 'Use for the primary action on a page or form. It should be the most prominent action visually.',
-                            avoid: 'Avoid having multiple primary buttons on the same page as it creates visual competition.'
-                        },
-                        outline: {
-                            heading: 'Outline Button Guidelines',
-                            use: 'Use for secondary actions that provide alternatives or additional functionality on the current page.',
-                            avoid: 'Don’t use for navigation between pages; use links for that instead.'
-                        },
-                        danger: {
-                            heading: 'Danger Button Guidelines',
-                            use: 'Use for destructive actions like deleting data or canceling a critical process.',
-                            avoid: 'Don’t use for non-destructive actions; it may cause unnecessary alarm.'
-                        }
-                    };
-
-                    const updateButtonPreview = () => {
-                        const variant = variantSelect.value;
-                        let size = 'default';
-                        sizeRadios.forEach(radio => {
-                            if (radio.checked) size = radio.value;
-                        });
-
-                        previewButton.setAttribute('variant', variant);
-                        previewButton.setAttribute('size', size);
-                        previewButton.textContent = variant.charAt(0).toUpperCase() + variant.slice(1) + ' Button';
-
-                        // Update docs
-                        const docs = variantDocs[variant];
-                        buttonHeading.textContent = docs.heading;
-                        buttonList.innerHTML = `
+                // Update docs
+                const docs = variantDocs[variant];
+                buttonHeading.textContent = docs.heading;
+                buttonList.innerHTML = `
                             <li><strong>When to use:</strong> ${docs.use}</li>
                             <li><strong>When not to use:</strong> ${docs.avoid}</li>
                         `;
-                    };
+              };
 
-                    variantSelect.addEventListener('change', updateButtonPreview);
-                    sizeRadios.forEach(radio => radio.addEventListener('change', updateButtonPreview));
+              variantSelect.addEventListener("change", updateButtonPreview);
+              sizeRadios.forEach((radio) =>
+                radio.addEventListener("change", updateButtonPreview),
+              );
 
-                    copyButtonBtn.addEventListener('click', () => {
-                        const variant = previewButton.getAttribute('variant');
-                        const size = previewButton.getAttribute('size');
-                        const text = previewButton.textContent;
-                        const code = `<tdds-button variant="${variant}" size="${size}">${text}</tdds-button>`;
-                        copyToClipboard(code, copyButtonBtn);
-                    });
-                }
+              copyButtonBtn.addEventListener("click", () => {
+                const variant = previewButton.getAttribute("variant");
+                const size = previewButton.getAttribute("size");
+                const text = previewButton.textContent;
+                const code = `<tdds-button variant="${variant}" size="${size}">${text}</tdds-button>`;
+                copyToClipboard(code, copyButtonBtn);
+              });
+            }
 
-                // Datepicker Copy
-                const copyDatepickerBtn = document.getElementById('copy-datepicker-code');
-                if (copyDatepickerBtn) {
-                    copyDatepickerBtn.addEventListener('click', () => {
-                        const code = `<tdds-datepicker label="Appointment date" hint="mm/dd/yyyy"></tdds-datepicker>`;
-                        copyToClipboard(code, copyDatepickerBtn);
-                    });
-                }
-            });
+            // Datepicker Copy
+            const copyDatepickerBtn = document.getElementById(
+              "copy-datepicker-code",
+            );
+            if (copyDatepickerBtn) {
+              copyDatepickerBtn.addEventListener("click", () => {
+                const code = `<tdds-datepicker label="Appointment date" hint="mm/dd/yyyy"></tdds-datepicker>`;
+                copyToClipboard(code, copyDatepickerBtn);
+              });
+            }
+          });
         </script>
-        </section>
-            <section id="results">
-                <h2>Results</h2>
-                <div class="metrics-grid">
-                    <div class="metric-card">
-                        <span class="metric-value">24+</span>
-                        <span class="metric-label">projects using the design system</span>
-                    </div>
-                    <div class="metric-card">
-                        <span class="metric-value">>75%</span>
-                        <span class="metric-label">fewer redundant design discussions</span>
-                    </div>
-                    <div class="metric-card">
-                        <span class="metric-value">100+</span>
-                        <span class="metric-label">compliance issues fixed</span>
-                    </div>
-                </div>
-            </section>
-            <section id="more">
-                <h3>Other Projects</h3>
-                <div class="more-projects-grid">
-                    <a href="uscis.html" class="more-project-card">
-                        <img src="images/projects/uscis/uscis_award-small.webp" alt="Global Asylum">
-                        <h4>Global Asylum</h4>
-                    </a>
-                    <a href="bridges-to-science.html" class="more-project-card">
-                        <img src="images/projects/b2s/b2sMockup-small.webp" alt="Bridges to Science">
-                        <h4>Bridges to Science</h4>
-                    </a>
-                </div>
-            </section>
-            <section id="cta">
-    <div class="cta-container">
-        <h2 class="cta-title">Need a design system?</h2>
-        <p>I got you covered.</p>
-      <a href="mailto:heynickleake@gmail.com?subject=hey%20whats%20up" class="cta-button">Let's work together</a>
-    </div>
-</section>
-            
-             
-        </main>
-        <footer>
-            <ul class="footer__nav" id="footer" aria-label="Social media links">
-                <li class="footer__link">
-                    <a href="https://www.linkedin.com/in/nickleake/" aria-label="Visit Nick's LinkedIn profile">
-                        <img alt="LinkedIn logo" class="social" src="images/socials/linkedin-logo.svg">
-                    </a>
-                </li>
-                <li class="footer__link">
-                    <a href="https://dribbble.com/nick_leake" aria-label="Visit Nick's Dribbble profile">
-                        <img alt="Dribbble basketball logo" class="social" src="images/socials/dribbble-logo.svg">
-                    </a>
-                </li>
-                <li class="footer__link">
-                    <a href="https://www.instagram.com/nleake/" aria-label="Visit Nick's Instagram profile">
-                        <img alt="Instagram logo" class="social" src="images/socials/instagram-logo.svg">
-                    </a>
-                </li>
-                <li class="footer__link">
-                    <a href="https://github.com/nleake" aria-label="Visit Nick's GitHub profile">
-                        <img alt="GitHub logo" class="social" src="images/socials/github-logo.svg">
-                    </a>
-                </li>
-            </ul>
-            <a href="index.html">
-                <img alt="logo for Leek Designs of a fist clutching a leek surrounded by stars" id="footer_logo" src="images/leek_logo_bw.svg">
-            </a>
-        </footer>
-    </body>
+      </section>
+      <section id="results">
+        <h2>Results</h2>
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <span class="metric-value">24+</span>
+            <span class="metric-label">projects using the design system</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">>75%</span>
+            <span class="metric-label">fewer redundant design discussions</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">100+</span>
+            <span class="metric-label">compliance issues fixed</span>
+          </div>
+        </div>
+      </section>
+      <section id="more">
+        <h3>Other Projects</h3>
+        <div class="more-projects-grid">
+          <a href="uscis.html" class="more-project-card">
+            <img
+              src="images/projects/uscis/uscis_award-small.webp"
+              alt="Global Asylum"
+            />
+            <h4>Global Asylum</h4>
+          </a>
+          <a href="bridges-to-science.html" class="more-project-card">
+            <img
+              src="images/projects/b2s/b2sMockup-small.webp"
+              alt="Bridges to Science"
+            />
+            <h4>Bridges to Science</h4>
+          </a>
+        </div>
+      </section>
+      <section id="cta">
+        <div class="cta-container">
+          <h2 class="cta-title">Need a design system?</h2>
+          <p>I got you covered.</p>
+          <a
+            href="mailto:heynickleake@gmail.com?subject=hey%20whats%20up"
+            class="cta-button"
+            >Let's work together</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer>
+      <ul class="footer__nav" id="footer" aria-label="Social media links">
+        <li class="footer__link">
+          <a
+            href="https://www.linkedin.com/in/nickleake/"
+            aria-label="Visit Nick's LinkedIn profile"
+          >
+            <img
+              alt="LinkedIn logo"
+              class="social"
+              src="images/socials/linkedin-logo.svg"
+            />
+          </a>
+        </li>
+        <li class="footer__link">
+          <a
+            href="https://dribbble.com/nick_leake"
+            aria-label="Visit Nick's Dribbble profile"
+          >
+            <img
+              alt="Dribbble basketball logo"
+              class="social"
+              src="images/socials/dribbble-logo.svg"
+            />
+          </a>
+        </li>
+        <li class="footer__link">
+          <a
+            href="https://www.instagram.com/nleake/"
+            aria-label="Visit Nick's Instagram profile"
+          >
+            <img
+              alt="Instagram logo"
+              class="social"
+              src="images/socials/instagram-logo.svg"
+            />
+          </a>
+        </li>
+        <li class="footer__link">
+          <a
+            href="https://github.com/nleake"
+            aria-label="Visit Nick's GitHub profile"
+          >
+            <img
+              alt="GitHub logo"
+              class="social"
+              src="images/socials/github-logo.svg"
+            />
+          </a>
+        </li>
+      </ul>
+      <a href="index.html">
+        <img
+          alt="logo for Leek Designs of a fist clutching a leek surrounded by stars"
+          id="footer_logo"
+          src="images/leek_logo_bw.svg"
+        />
+      </a>
+    </footer>
+  </body>
 </html>
